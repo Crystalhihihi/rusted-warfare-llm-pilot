@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.env
+secret.toml
+agent/classes/
+agent/dist/
+agent/lib/
+agent/logs/
+decompiled/
+logs/
+matches/
+.playwright-mcp/
+*.log
+docs/progress-archive/
+docs/superpowers/
+docs/frontend-notes.md

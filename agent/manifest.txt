@@ -1,0 +1,3 @@
+Premain-Class: rw.rebuild.agent.Agent
+Can-Redefine-Classes: false
+Can-Retransform-Classes: false

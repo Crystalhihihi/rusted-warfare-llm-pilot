@@ -1,0 +1,33 @@
+[runtime]
+roles = ["commander", "land", "build", "air", "navy"]
+fast_enabled = true
+allow_multiplayer = true
+allow_forced_interrupt = false
+match_directory = "matches"
+
+[models.commander]
+alias = "kimi-code/k3.1-pro"
+effort = "high"
+
+[models.land]
+alias = "kimi-code/kimi-for-coding"
+effort = "max"
+
+[models.build]
+alias = "kimi-code/kimi-for-coding"
+effort = "max"
+
+[models.air]
+alias = "kimi-code/kimi-for-coding"
+effort = "max"
+
+[models.navy]
+alias = "kimi-code/kimi-for-coding"
+effort = "max"
+
+[models.fast]
+base_url = "https://api.siliconflow.cn/v1"
+api_key_env = "SILICONFLOW_API_KEY"
+model = "Qwen/Qwen3.5-27B"
+enable_thinking = false
+manual_backup_model = "deepseek-ai/DeepSeek-V3.1-Terminus"

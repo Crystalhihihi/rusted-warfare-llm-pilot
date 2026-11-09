@@ -1,0 +1,15 @@
+src/rw/rebuild/agent/Agent.java
+src/rw/rebuild/agent/BuildPayload.java
+src/rw/rebuild/agent/CommandPolicy.java
+src/rw/rebuild/agent/CommandRequest.java
+src/rw/rebuild/agent/ConfirmationPolicy.java
+src/rw/rebuild/agent/FootprintPolicy.java
+src/rw/rebuild/agent/GameCommands.java
+src/rw/rebuild/agent/GameReflect.java
+src/rw/rebuild/agent/GameRuntime.java
+src/rw/rebuild/agent/GameTickObject.java
+src/rw/rebuild/agent/Json.java
+src/rw/rebuild/agent/Log.java
+src/rw/rebuild/agent/MatchProvider.java
+src/rw/rebuild/agent/NdjsonServer.java
+src/rw/rebuild/agent/StateSnapshots.java
